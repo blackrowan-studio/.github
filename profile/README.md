@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/blackrowan-studio/claude-wake/main/docs/images/celtic/blackrowan.png" alt="Blackrowan Studio" width="120">
+</p>
+
+<h1 align="center">Blackrowan Studio</h1>
+
 <p align="center"><b>Small, well-made Windows apps.</b><br>
 Easy to install, clear about what they do, and every installer built in public.</p>
 
