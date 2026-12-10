@@ -4,14 +4,23 @@
 
 <h1 align="center">Blackrowan Studio</h1>
 
-<p align="center"><b>Small, well-made Windows apps.</b><br>
-Easy to install, clear about what they do, and every installer built in public.</p>
+<p align="center"><b>Small, well-made Windows apps, built with AI and checked by a person.</b><br>
+Easy to install, clear about what they do, and ready for an IT team to deploy.</p>
 
 | | App | What it does |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/blackrowan-studio/claude-wake/main/assets/claude-wake.png" width="48" alt=""> | **[Claude Wake](https://github.com/blackrowan-studio/claude-wake)** | Say "Hey Claude" and the Claude desktop app comes forward and starts voice mode. Speech is recognized on your PC. |
 | <img src="https://raw.githubusercontent.com/blackrowan-studio/claude-account-switcher/main/assets/claude-switcher.png" width="48" alt=""> | **[Claude Account Switcher](https://github.com/blackrowan-studio/claude-account-switcher)** | Switch the Claude desktop app between work and personal accounts in seconds, without signing out. |
 
-**For IT and firms:** every app has a deployment guide (silent install, Intune, what it touches on the PC and network) and a security policy. They're free community tools, not made or supported by Anthropic.
+## How I build
 
-<p align="center"><sub>Made by Noel Mabry · Blackrowan since 2000</sub></p>
+- **Private by design.** Apps do their work on your PC and collect nothing. When something has to leave the PC, like a bug report, names, email addresses and private links are blanked out first.
+- **Ready for IT.** Every app installs per user without admin rights and comes with a deployment guide: silent install, Intune settings, and a list of everything it touches on the PC and network.
+- **Open and checkable.** The source code is public, and every installer is built from it by GitHub, so anyone can see exactly what they're running.
+- **AI-assisted, human-directed.** I write the specs, make every decision and test every build. Claude helps write the code and the docs. Each app's page explains how it was built.
+
+## About
+
+Built by Noel Mabry, an IT technician who supports architecture and engineering firms. Blackrowan since 2000.
+
+<p align="center"><sub>Free community tools · Not made or supported by Anthropic</sub></p>
