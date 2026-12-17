@@ -7,7 +7,7 @@
 <p align="center"><b>Small, well-made apps for Windows and the web, built with AI and checked by a person.</b><br>
 Easy to use, clear about what they do, and the Windows apps are ready for an IT team to deploy.</p>
 
-| | App | What it does |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | What it does |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/blackrowan-studio/claude-wake/main/assets/claude-wake.png" width="48" alt=""> | **[Claude Wake](https://github.com/blackrowan-studio/claude-wake)** | Say "Hey Claude" and the Claude desktop app comes forward and starts voice mode. Speech is recognized on your PC. |
 | <img src="https://raw.githubusercontent.com/blackrowan-studio/claude-account-switcher/main/assets/claude-switcher.png" width="48" alt=""> | **[Claude Account Switcher](https://github.com/blackrowan-studio/claude-account-switcher)** | Switch the Claude desktop app between work and personal accounts in seconds, without signing out. |
