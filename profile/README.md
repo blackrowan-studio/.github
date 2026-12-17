@@ -13,6 +13,21 @@ Easy to use, clear about what they do, and the Windows apps are ready for an IT 
 | <img src="https://raw.githubusercontent.com/blackrowan-studio/claude-account-switcher/main/assets/claude-switcher.png" width="48" alt=""> | **[Claude Account Switcher](https://github.com/blackrowan-studio/claude-account-switcher)** | Switch the Claude desktop app between work and personal accounts in seconds, without signing out. |
 | <img src="https://raw.githubusercontent.com/blackrowan-studio/.github/main/profile/images/data-center-siting.png" width="48" alt=""> | **[Data Center Siting Calculator](https://data-center-siting.pages.dev)** | Compare all 50 states and DC for building a data center: the return, power prices, taxes, pause rules and what community benefits cost. Free in your web browser; Pro adds this month's data, every county, monthly reports and a community impact report. **Early adopter price: $14 a month, locked in for as long as you stay subscribed, until March 8, 2027 or the first 100 subscribers.** **[Open the app](https://data-center-siting.pages.dev)** |
 
+## See it in action
+
+**[Data Center Siting Calculator](https://data-center-siting.pages.dev)** (click a picture to see it full size)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/blackrowan-studio/.github/main/profile/images/data-center-siting/calculator.png"><img src="https://raw.githubusercontent.com/blackrowan-studio/.github/main/profile/images/data-center-siting/calculator.png" alt="Calculator: Pick a state and size, and see the yearly return, build cost and years to earn back."></a><br><b>Calculator</b><br>Pick a state and size, and see the yearly return, build cost and years to earn back.</td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/blackrowan-studio/.github/main/profile/images/data-center-siting/compare-states.png"><img src="https://raw.githubusercontent.com/blackrowan-studio/.github/main/profile/images/data-center-siting/compare-states.png" alt="Compare states: All 50 states and DC ranked by return, with power prices, taxes, pause rules and water stress."></a><br><b>Compare states</b><br>All 50 states and DC ranked by return, with power prices, taxes, pause rules and water stress.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/blackrowan-studio/.github/main/profile/images/data-center-siting/counties-pro.png"><img src="https://raw.githubusercontent.com/blackrowan-studio/.github/main/profile/images/data-center-siting/counties-pro.png" alt="Counties (Pro): Every county in a state: disaster risk, drought, power companies and local pauses."></a><br><b>Counties (Pro)</b><br>Every county in a state: disaster risk, drought, power companies and local pauses.</td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/blackrowan-studio/.github/main/profile/images/data-center-siting/reports-pro.png"><img src="https://raw.githubusercontent.com/blackrowan-studio/.github/main/profile/images/data-center-siting/reports-pro.png" alt="Reports (Pro): Download the monthly spreadsheet, the PDF report and a community impact report."></a><br><b>Reports (Pro)</b><br>Download the monthly spreadsheet, the PDF report and a community impact report.</td>
+</tr>
+</table>
+
 ## How I build
 
 - **Private by design.** Apps do their work on your device and collect nothing. When something has to leave the PC, like a bug report, names, email addresses and private links are blanked out first. Web apps keep your settings in your own browser; the only thing they send is a Pro license key, to check it.
